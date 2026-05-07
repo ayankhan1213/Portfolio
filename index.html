@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Front-End Developer Portfolio">
+    <title>Front-End Developer | Portfolio</title>
+    
+    <!-- Google Fonts: Inter and Poppins -->
+     <link href="https://fonts.cdnfonts.com/css/itc-avant-garde-pro-md" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">Ayan<span>Khan</span>.</a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Journey</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            
+            <div class="container hero-container">
+                <div class="hero-content reveal-up">
+                    <span class="badge">Welcome to my universe</span>
+                    <h1 class="hero-title">HI, I'M AYAN KHAN <br><span class="text-gradient">FRONT-END DEVELOPER</span></h1>
+                    <p class="hero-subtitle">Crafting high-performance, visually stunning web experiences with modern technologies and clean architecture.</p>
+                    
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper reveal-up" style="transition-delay: 0.2s;">
+                    <div class="glass-card profile-card">
+                        <div class="profile-img-container">
+                            <!-- Placeholder Profile Image -->
+                            <img src="./Images/ayan.png" alt="Developer Profile" class="profile-img">
+                        </div>
+                        <div class="floating-tech tech-1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"></div>
+                        <div class="floating-tech tech-2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"></div>
+                        <div class="floating-tech tech-3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Skills Section (Bento Grid Style) -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">About & Skills</h2>
+                    <p class="section-desc">Who I am and what I can do.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <!-- About Card -->
+                    <div class="bento-item glass-card about-card reveal-up">
+                        <h3 class="bento-title">About Me</h3>
+                        <p>I'm a passionate Front-End Developer specializing in building exceptional digital experiences. I focus on writing clean, elegant, and efficient code to create user-centric and responsive applications.</p>
+                        <div class="stats-row">
+                            <div class="stat">
+                                <span class="stat-number">1+</span>
+                                <span class="stat-label">Years Exp.</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">20+</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Card -->
+                    <div class="bento-item glass-card skills-card reveal-up" style="transition-delay: 0.2s;">
+                        <h3 class="bento-title">Tech Stack</h3>
+                        <div class="skills-grid">
+                            <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" style="width: 20px; margin-right: 8px;"> HTML5</span>
+                            <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" style="width: 20px; margin-right: 8px;"> CSS3</span>
+                            <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" style="width: 20px; margin-right: 8px;"> JavaScript</span>
+                            <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" style="width: 20px; margin-right: 8px;"> React.js</span>
+                            <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" style="width: 20px; margin-right: 8px; filter: invert(1);"> Next.js</span>
+                            <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind" style="width: 20px; margin-right: 8px;"> Tailwind CSS</span>
+                            <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" style="width: 20px; margin-right: 8px; filter: invert(1);"> GitHub</span>
+                            <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" style="width: 20px; margin-right: 8px;"> Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Projects Showcase</h2>
+                    <p class="section-desc">Premium, large cards, immersive hover effects.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal-up">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Saloon Website" class="project-img">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Saloon Website</h3>
+                            <p class="project-desc">A modern, elegant website for a hair and beauty salon with a sleek UI.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://phenomenal-salmiakki-6f398b.netlify.app/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=80" alt="Todo App" class="project-img">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Todo App</h3>
+                            <p class="project-desc">A minimalist task management application with dynamic UI updates.</p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">DOM</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://mellow-licorice-4f29f9.netlify.app/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=800&q=80" alt="E-Commerce Website" class="project-img">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">E-Commerce Website</h3>
+                            <p class="project-desc">A fully responsive online store front-end with smooth animations.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML/CSS</span>
+                                <span class="tag">JS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://effulgent-hummingbird-6baff3.netlify.app/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card reveal-up" style="transition-delay: 0.3s;">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=800&q=80" alt="Quiz App" class="project-img">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Quiz App</h3>
+                            <p class="project-desc">An interactive quiz application featuring real-time score tracking.</p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Logic</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://subtle-dango-619ba2.netlify.app/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card glass-card reveal-up" style="transition-delay: 0.4s;">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1517059224940-d4af9eec41b7?auto=format&fit=crop&w=800&q=80" alt="Apple Website Clone" class="project-img">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Apple Website Clone</h3>
+                            <p class="project-desc">A pixel-perfect clone of the Apple homepage, demonstrating advanced CSS skills.</p>
+                            <div class="project-tags">
+                                <span class="tag">CSS Grid</span>
+                                <span class="tag">Flexbox</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://lively-cupcake-59570c.netlify.app/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6-->
+                     <div class="project-card glass-card reveal-up" style="transition-delay: 0.4s;">
+                        <div class="project-img-wrapper">
+                            <img src="./Images/Stop watch.png" alt="Stop Watch" class="project-img">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Stop Watch</h3>
+                            <p class="project-desc">A fully responsive stopwatch for timing your sprints and intervals. It features a clean, minimalist design with intuitive controls for starting, stopping, and resetting the timer.</p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">HTML/CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://poetic-salmiakki-a94c7d.netlify.app/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Testimonials -->
+        <section id="experience" class="experience section">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Journey & Experience</h2>
+                    <p class="section-desc">My professional timeline.</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2023 - Present</span>
+                            <h3 class="timeline-title">Senior Front-End Developer</h3>
+                            <h4 class="timeline-company">Tech Innovators Inc.</h4>
+                            <p>Leading the front-end team to build high-performance web applications. Implemented a new design system reducing UI inconsistencies by 40%.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal-up" style="transition-delay: 0.2s;">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2021 - 2023</span>
+                            <h3 class="timeline-title">Web Developer</h3>
+                            <h4 class="timeline-company">Creative Digital Agency</h4>
+                            <p>Developed interactive, responsive, and cross-browser compatible websites for diverse clients using modern JavaScript frameworks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p class="section-desc">Have a project in mind? Let's build something great together.</p>
+                </div>
+
+                <div class="contact-info reveal-up" style="text-align: center; margin-bottom: 40px; color: var(--text-muted);">
+                    <p style="font-size: 1.1rem; margin-bottom: 8px;"><strong style="color: var(--accent-cyan);">Email:</strong> aw1800606@gmail.com</p>
+                    <p style="font-size: 1.1rem;"><strong style="color: var(--accent-cyan);">Phone:</strong> 0349 0243870</p>
+                </div>
+
+                <div class="contact-container reveal-up">
+                    <form action="https://formsubmit.co/aw1800606@gmail.com" method="POST" class="contact-form glass-card">
+                        <!-- Redirect after submission -->
+                        <input type="hidden" name="_next" value="https://ayankhan.netlify.app/"> <!-- Optional, just goes back -->
+                        <input type="hidden" name="_captcha" value="false">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">Ayan<span>Khan</span>.</div>
+            <p class="copyright">&copy; 2026 All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com/ayankhan1213" target="_blank" class="social-link" title="GitHub">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" style="width: 24px; filter: invert(1);">
+                </a>
+                <a href="mailto:aw1800606@gmail.com" class="social-link" title="Email">
+                    <svg style="width: 22px; fill: currentColor;" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Files -->
+    <script src="js/script.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/ui.js"></script>
+</body>
+</html>
